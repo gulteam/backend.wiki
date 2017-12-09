@@ -18,6 +18,12 @@
     * Fields:
         * `NAME` - [LECTURER | DEPARTMENT_MEMBER | USER | ADMINISTRATOR]
     * Relationships:
+        * `HAS_AUTHORITY` to `AUTHORITY` - relation to role's special authorities.
+***
+* `AUTHORITY` authorites like "Edit course" or "Change roles".
+    * Fields:
+        * `NAME`
+    * Relationships:
 ***
 * `BASIC_EDUCATION_PROGRAM` label for basic education program.
     * Fields:
