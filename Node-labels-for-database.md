@@ -1,6 +1,6 @@
 * `USER` basic node, representated every user. (Divided by roles: lecturer/department/deanery/etc.)
     * Fields:
-        * `NAME` 
+        * `FIRST_NAME` 
         * `SECOND_NAME` 
         * `LOGIN` - any identifier mail or smth. else
         * `PASSWORD` - password or hash 
