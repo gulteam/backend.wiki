@@ -35,6 +35,7 @@
     * Fields:
         * `AMOUNT` - amount in hours.
         * `SEMESTER` - semester in which course will be read.
+        * `ATTESTATION_FORM` - [EXAM | CREDIT | DIFFERENTEATED_CREDIT | OTHER]
     * Relationships:
 ***
 * `COURSE` label for course
