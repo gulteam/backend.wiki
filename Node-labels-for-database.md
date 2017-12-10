@@ -27,6 +27,7 @@
 ***
 * `BASIC_EDUCATION_PROGRAM` label for basic education program.
     * Fields:
+        * `NAME`
     * Relationships:
         * `CONTAINS` to `COURSE`, `TEMPLATE_COURSE` - relation to parts of education program.
 ***
