@@ -1,3 +1,5 @@
+**(!) All labels should be in upper case!**
+
 * `USER` basic node, representated every user. (Divided by roles: lecturer/department/deanery/etc.)
     * Fields:
         * `FIRST_NAME` 
