@@ -9,7 +9,19 @@
     * Relationships:
         * `HAS_TOKEN` to `TOKEN`
         * `IS_A` to `ROLE` - relation to user's role.
-        * `WORKS_ON` to `DEPARTMENT` - relation to user's role.
+***
+* `FACULTY` label for faculty.
+    * Fields:
+        * `NAME`
+    * Relationships:
+        * `DIVIDES` to `DEPARTMENT`
+        * `CONTAINS` to `USER`
+***
+* `DEPARTMENT` label for departmnt.
+    * Fields:
+        * `NAME`
+    * Relationships:
+        * `CONTAINS` to `USER`
 ***
 * `TOKEN` label for authorization token.
     * Fields:
@@ -18,7 +30,7 @@
 ***
 * `ROLE` role label for department member. Department members select the people that responsible for the courses.
     * Fields:
-        * `NAME` - [LECTURER | DEPARTMENT_MEMBER | USER | ADMINISTRATOR]
+        * `NAME` - [LECTURER | DEAN_MEMBER | DEPARTMENT_MEMBER | USER | ADMINISTRATOR]
     * Relationships:
         * `HAS_AUTHORITY` to `AUTHORITY` - relation to role's special authorities.
 ***
