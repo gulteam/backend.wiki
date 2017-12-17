@@ -14,7 +14,7 @@
     * Fields:
         * `NAME`
     * Relationships:
-        * `DIVIDES` to `DEPARTMENT`
+        * `DIVIDES_TO` to `DEPARTMENT`
         * `CONTAINS` to `USER`
 ***
 * `DEPARTMENT` label for departmnt.
