@@ -60,6 +60,7 @@
         * `ATTESTATION_FORM` - [EXAM | CREDIT | DIFFERENTEATED_CREDIT | OTHER]
         * `APPROVED` - flag that means if course approved, or it need to be checked.
     * Relationships:
+        * `CREATED_BY` to `USER` - 1:1 to user who create this course in DB.
         * `BASED_ON` to `COURSE` - relationship to previous course.
         * `IMPLEMENTS` to `TEMPLATE_COURSE` - it means that this course based on selected template.
         * `READS_BY` to `LECTURER`
