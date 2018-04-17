@@ -44,6 +44,8 @@
         * `NAME`
     * Relationships:
         * `CONTAINS` to `COURSE`, `TEMPLATE_COURSE` - relation to parts of education program.
+        * `CREATED_BY` to `USER` - 1:1 to user who create this education program in DB.
+        * `BELONGS_TO` to `FACULTY` - 1:1 to faculty for which this education program creates.
 ***
 * `TEMPLATE_COURSE` label for template for courses, that will be used by departments, to create new courses.
     * Fields:
